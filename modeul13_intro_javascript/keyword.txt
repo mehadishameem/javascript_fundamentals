@@ -1,0 +1,24 @@
+// number letter allowed
+// con not start with a number
+// no quota.
+// no key word in variable name
+var false = 50;
+var var=50;
+
+// no space
+var is happy = false;
+var ishapy = true;(allowed)
+
+
+// no quote
+
+var address = "kochu khet";
+
+// name is case sensative;
+
+address
+Address two are different
+
+// long variable name
+
+var my_current_home_address

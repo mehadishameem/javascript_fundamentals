@@ -1,0 +1,5 @@
+const a = isNaN('10');
+const b = isNaN(2-10);
+
+console.log(a);
+console.log(b);
